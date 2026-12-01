@@ -9,7 +9,7 @@ workflows:
     '.github/workflows/eval.yml':
         - 'actions/checkout@v4.4.0'
         - 'actions/upload-artifact@v4.6.2'
-        - 'azure/setup-azd@v2.4.0'
+        - 'azure/setup-azd@v2.4.1'
     '.github/workflows/infection.yml':
         - 'actions/checkout@v4.4.0'
         - 'shivammathur/setup-php@2.40.0'
@@ -26,9 +26,9 @@ dependencies:
         commit: 'sha1-ea165f8d65b6e75b540449e92b4886f43607fa02'
         owner_id: 44036562
         repo_id: 192625955
-    'azure/setup-azd@v2.4.0':
-        ref: 'v2.4.0'
-        commit: 'sha1-0b7e3a35ab00f2eee7080c845eb39c3f0ebfa553'
+    'azure/setup-azd@v2.4.1':
+        ref: 'v2.4.1'
+        commit: 'sha1-413f112a14d9b57e38ed09d704c451124cd4ff08'
         owner_id: 6844498
         repo_id: 658906830
     'shivammathur/setup-php@2.40.0':
