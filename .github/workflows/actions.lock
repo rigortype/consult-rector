@@ -5,14 +5,14 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
-        - 'shivammathur/setup-php@2.40.0'
+        - 'shivammathur/setup-php@2.41.0'
     '.github/workflows/eval.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
         - 'azure/setup-azd@v2.4.1'
     '.github/workflows/infection.yml':
         - 'actions/checkout@v7.0.1'
-        - 'shivammathur/setup-php@2.40.0'
+        - 'shivammathur/setup-php@2.41.0'
     '.github/workflows/release.yml':
         - 'actions/checkout@v7.0.1'
 dependencies:
@@ -31,8 +31,8 @@ dependencies:
         commit: 'sha1-413f112a14d9b57e38ed09d704c451124cd4ff08'
         owner_id: 6844498
         repo_id: 658906830
-    'shivammathur/setup-php@2.40.0':
-        ref: '2.40.0'
-        commit: 'sha1-eb7c497e18156a6bbabfef1d3a82760b9eda3962'
+    'shivammathur/setup-php@2.41.0':
+        ref: '2.41.0'
+        commit: 'sha1-c91f2a269170e088f7ac26baf75b2ed61772ce8a'
         owner_id: 1571086
         repo_id: 206578964
